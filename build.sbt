@@ -26,7 +26,7 @@ scalacOptions += "-Werror"
 publishTo := Some(Resolver.evolutionReleases)
 
 libraryDependencies ++= Seq(
-  "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6",
+  "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0",
   "com.google.guava" % "guava" % "33.8.0-jre",
   "com.google.code.findbugs" % "jsr305" % "3.0.2",
   "org.scalatest" %% "scalatest" % "3.2.20" % Test,
